@@ -1,14 +1,21 @@
 ---
 title: "Financial repression in general equilibrium: The case of the United States, 1948–1974"
-date: 2026-09-01
+date: 2026-12-07
 tags: ["financial repression", "government debt", "interest rates", "banks", "DSGE", "United States"]
 authors:
   - "Martin Kliem"
   - "Alexander Kriwoluzky"
   - "Gernot J. Müller"
   - "Alexander Scheer"
-excerpt: "with Martin Kliem, Gernot J. Müller, and Alexander Scheer, Working paper, 2026. Conditionally accepted at **American Economic Journal: Macroeconomics**"
+excerpt: "with Martin Kliem, Gernot J. Müller, Alexander Scheer, **American Economic Journal: Macroeconomics**, forthcoming."
+aliases:
+  - /working-papers/financial_repression/
+  - /working-papers/financial_repression/financial_repression/
 links:
+  - icon: external-link-alt
+    icon_pack: fas
+    name: Journal version
+    url: "https://www.aeaweb.org/articles?id=10.1257/mac.20240120"
   - icon: file-pdf
     icon_pack: fas
     name: Working paper
@@ -18,7 +25,6 @@ links:
     name: DIW Discussion Paper 2075
     url: "https://www.diw.de/de/diw_01.c.897754.de/publikationen/diskussionspapiere/2024_2075/financial_repression_in_general_equilibrium__the_case_of_the_united_states__1948___1974.html"
 layout: single
-type: "working-papers"
 ---
 
 ##### Abstract
