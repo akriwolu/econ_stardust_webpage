@@ -26,7 +26,7 @@ This part of the course is built around the New Keynesian model and the question
 - **Week 1 (Dec 9):** A small sample of macro-history ([Slides](https://www.alexanderkriwoluzky.com/teaching/AMA_I_lecture_1.pdf))
 
 ### Monetary policy
-- **Week 2 (Dec 16):** The classical monetary model
+- **Week 2 (Dec 16):** The classical monetary model ([Slides](https://www.alexanderkriwoluzky.com/teaching/AMA_I_lecture_2.pdf), [Handout](https://www.alexanderkriwoluzky.com/teaching/AMA_I_handout_2.pdf))
 - **Week 3 (Jan 6):** The basic New Keynesian model
 - **Week 4 (Jan 13):** Monetary policy design — determinacy and optimal policy
 
