@@ -23,7 +23,7 @@ This part of the course is built around the New Keynesian model and the question
 **Syllabus:** [Download PDF](https://www.alexanderkriwoluzky.com/teaching/AMA_I_syllabus_2026.pdf)
 
 ### Introduction
-- **Week 1 (Dec 9):** A small sample of macro-history
+- **Week 1 (Dec 9):** A small sample of macro-history ([Slides](https://www.alexanderkriwoluzky.com/teaching/AMA_I_lecture_1.pdf))
 
 ### Monetary policy
 - **Week 2 (Dec 16):** The classical monetary model
